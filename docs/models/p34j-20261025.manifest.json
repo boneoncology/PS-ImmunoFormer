@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "files": {
+    "LICENSE.scGPT.txt": "1ceeacbed51e2890187425547bc2efd16c1b7ad45189b7dfb21e83a45a2e9d9e",
+    "config.json": "e9d508fa031ae681dac1ac2b95dae23d37de3f43bc6c6048038de294f1cc1e4b",
+    "genes.json": "90976ce25bbfe9372a1359899bb2ff334d9c6b05fcd9e53654598fafecee743c",
+    "model.pt": "fa5f52a1c6dc3a4947682155b68526ec779bfadb423c0d81b0f04445aef3b18a",
+    "model_card.json": "e4013966b8028d7447e39486679744dcc74229615d0d6d97036eee12e64b5e95",
+    "vocab.json": "eac237f0298b511150be18c984ea74fc34acba299e2ed1fa43d0e1c0ae85ae0c"
+  }
+}

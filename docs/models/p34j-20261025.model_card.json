@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "model_id": "p34j-20261025",
+  "software_version": "0.1.0a1",
+  "display_name": "PS-ImmunoFormer research preview: P34J cell annotation",
+  "release_status": "local_research_preview_not_publicly_uploaded",
+  "architecture": "scGPT continuous gene/value encoder, 12 Transformer layers, normalized CLS and a 36-label linear classifier",
+  "task": "Single-cell RNA-seq annotation agreeing with existing obs annotations",
+  "classes": [
+    "B",
+    "CAF_iCAF",
+    "CAF_myCAF",
+    "DDLPS_Tumor_Adipogenic",
+    "DDLPS_Tumor_Proliferative",
+    "DSRCT_Tumor_Epithelial",
+    "DSRCT_Tumor_Fibroblast_like",
+    "DSRCT_Tumor_Rhabdomyogenic",
+    "Dendritic",
+    "EWS_Tumor_FibroblastLike",
+    "EWS_Tumor_Osteoblast",
+    "Endothelial_Blood",
+    "Endothelial_Lymphatic",
+    "Epithelial",
+    "FS_Tumor_FibroblastLike",
+    "GIST_Tumor_KIT",
+    "GIST_Tumor_PDGFRA",
+    "LMS_Tumor_Contractile",
+    "LMS_Tumor_Synthetic",
+    "MPNST_Tumor_Mesenchymal_like",
+    "MPNST_Tumor_Schwann_like",
+    "Macrophage_Monocyte",
+    "Mast",
+    "NK",
+    "OS_Tumor_Chondroblast",
+    "OS_Tumor_Osteoblast",
+    "Pericyte",
+    "Plasma",
+    "RMS_Tumor_Early",
+    "RMS_Tumor_Late",
+    "SYS_Tumor_Epithelial",
+    "SYS_Tumor_Mesenchymal",
+    "T_CD4",
+    "T_CD8",
+    "UPS_Tumor_Fibroblast",
+    "UPS_Tumor_Myofibroblast"
+  ],
+  "supported_classes": [
+    "B",
+    "CAF_iCAF",
+    "CAF_myCAF",
+    "DDLPS_Tumor_Adipogenic",
+    "DDLPS_Tumor_Proliferative",
+    "DSRCT_Tumor_Epithelial",
+    "DSRCT_Tumor_Fibroblast_like",
+    "DSRCT_Tumor_Rhabdomyogenic",
+    "Dendritic",
+    "Endothelial_Blood",
+    "Endothelial_Lymphatic",
+    "Epithelial",
+    "GIST_Tumor_KIT",
+    "GIST_Tumor_PDGFRA",
+    "Macrophage_Monocyte",
+    "Mast",
+    "NK",
+    "OS_Tumor_Chondroblast",
+    "OS_Tumor_Osteoblast",
+    "Pericyte",
+    "Plasma",
+    "RMS_Tumor_Early",
+    "RMS_Tumor_Late",
+    "SYS_Tumor_Mesenchymal",
+    "T_CD4",
+    "T_CD8"
+  ],
+  "unsupported_validation_classes": [
+    "EWS_Tumor_FibroblastLike",
+    "EWS_Tumor_Osteoblast",
+    "FS_Tumor_FibroblastLike",
+    "LMS_Tumor_Contractile",
+    "LMS_Tumor_Synthetic",
+    "MPNST_Tumor_Mesenchymal_like",
+    "MPNST_Tumor_Schwann_like",
+    "SYS_Tumor_Epithelial",
+    "UPS_Tumor_Fibroblast",
+    "UPS_Tumor_Myofibroblast"
+  ],
+  "validation_support": {
+    "B": 1425,
+    "CAF_iCAF": 22081,
+    "CAF_myCAF": 4580,
+    "DDLPS_Tumor_Adipogenic": 284,
+    "DDLPS_Tumor_Proliferative": 90,
+    "DSRCT_Tumor_Epithelial": 5917,
+    "DSRCT_Tumor_Fibroblast_like": 782,
+    "DSRCT_Tumor_Rhabdomyogenic": 437,
+    "Dendritic": 595,
+    "EWS_Tumor_FibroblastLike": 0,
+    "EWS_Tumor_Osteoblast": 0,
+    "Endothelial_Blood": 1841,
+    "Endothelial_Lymphatic": 1788,
+    "Epithelial": 2530,
+    "FS_Tumor_FibroblastLike": 0,
+    "GIST_Tumor_KIT": 1046,
+    "GIST_Tumor_PDGFRA": 805,
+    "LMS_Tumor_Contractile": 0,
+    "LMS_Tumor_Synthetic": 0,
+    "MPNST_Tumor_Mesenchymal_like": 0,
+    "MPNST_Tumor_Schwann_like": 0,
+    "Macrophage_Monocyte": 7196,
+    "Mast": 23,
+    "NK": 2929,
+    "OS_Tumor_Chondroblast": 783,
+    "OS_Tumor_Osteoblast": 15367,
+    "Pericyte": 2186,
+    "Plasma": 2992,
+    "RMS_Tumor_Early": 32,
+    "RMS_Tumor_Late": 448,
+    "SYS_Tumor_Epithelial": 0,
+    "SYS_Tumor_Mesenchymal": 20,
+    "T_CD4": 5341,
+    "T_CD8": 2447,
+    "UPS_Tumor_Fibroblast": 0,
+    "UPS_Tumor_Myofibroblast": 0
+  },
+  "metrics_summary": {
+    "accuracy": 0.7170011314238075,
+    "macro_f1_supported": 0.5272039489792886,
+    "macro_f1_all_classes": 0.38075840759615287,
+    "patient_macro_f1": 0.5863488460716509,
+    "n_cells": 83965,
+    "n_classes": 36,
+    "n_supported_classes": 26,
+    "micro_f1": 0.7170011314238075,
+    "n_patient_groups": 9,
+    "n_studies": 6,
+    "metric_scope": "Repeated internal development validation; not an independent test"
+  },
+  "per_class_development_metrics": {
+    "B": {
+      "f1": 0.5379525107045543,
+      "support": 1425
+    },
+    "CAF_iCAF": {
+      "f1": 0.7512442864398172,
+      "support": 22081
+    },
+    "CAF_myCAF": {
+      "f1": 0.6460068865933578,
+      "support": 4580
+    },
+    "DDLPS_Tumor_Adipogenic": {
+      "f1": 0.4699599465954606,
+      "support": 284
+    },
+    "DDLPS_Tumor_Proliferative": {
+      "f1": 0.3644067796610169,
+      "support": 90
+    },
+    "DSRCT_Tumor_Epithelial": {
+      "f1": 0.7454900781719783,
+      "support": 5917
+    },
+    "DSRCT_Tumor_Fibroblast_like": {
+      "f1": 0.24108878807517822,
+      "support": 782
+    },
+    "DSRCT_Tumor_Rhabdomyogenic": {
+      "f1": 0.14276358873608383,
+      "support": 437
+    },
+    "Dendritic": {
+      "f1": 0.6305031446540881,
+      "support": 595
+    },
+    "EWS_Tumor_FibroblastLike": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "EWS_Tumor_Osteoblast": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "Endothelial_Blood": {
+      "f1": 0.7728740581270183,
+      "support": 1841
+    },
+    "Endothelial_Lymphatic": {
+      "f1": 0.5202546296296297,
+      "support": 1788
+    },
+    "Epithelial": {
+      "f1": 0.2892964940794056,
+      "support": 2530
+    },
+    "FS_Tumor_FibroblastLike": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "GIST_Tumor_KIT": {
+      "f1": 0.756214915797915,
+      "support": 1046
+    },
+    "GIST_Tumor_PDGFRA": {
+      "f1": 0.5167464114832536,
+      "support": 805
+    },
+    "LMS_Tumor_Contractile": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "LMS_Tumor_Synthetic": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "MPNST_Tumor_Mesenchymal_like": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "MPNST_Tumor_Schwann_like": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "Macrophage_Monocyte": {
+      "f1": 0.8282476024411508,
+      "support": 7196
+    },
+    "Mast": {
+      "f1": 0.25,
+      "support": 23
+    },
+    "NK": {
+      "f1": 0.8664063826175522,
+      "support": 2929
+    },
+    "OS_Tumor_Chondroblast": {
+      "f1": 0.42530413625304136,
+      "support": 783
+    },
+    "OS_Tumor_Osteoblast": {
+      "f1": 0.7831819424613422,
+      "support": 15367
+    },
+    "Pericyte": {
+      "f1": 0.270184361093452,
+      "support": 2186
+    },
+    "Plasma": {
+      "f1": 0.708889200954922,
+      "support": 2992
+    },
+    "RMS_Tumor_Early": {
+      "f1": 0.07046070460704607,
+      "support": 32
+    },
+    "RMS_Tumor_Late": {
+      "f1": 0.3756838905775076,
+      "support": 448
+    },
+    "SYS_Tumor_Epithelial": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "SYS_Tumor_Mesenchymal": {
+      "f1": 0.024464831804281346,
+      "support": 20
+    },
+    "T_CD4": {
+      "f1": 0.9096137256781367,
+      "support": 5341
+    },
+    "T_CD8": {
+      "f1": 0.8100633762243135,
+      "support": 2447
+    },
+    "UPS_Tumor_Fibroblast": {
+      "f1": 0.0,
+      "support": 0
+    },
+    "UPS_Tumor_Myofibroblast": {
+      "f1": 0.0,
+      "support": 0
+    }
+  },
+  "training_cells": 419953,
+  "development_validation_cells": 83965,
+  "probabilities_calibrated": false,
+  "ood_detection_validated": false,
+  "independent_external_validation": false,
+  "formal_model_acceptance": false,
+  "spatial_encoder_present": false,
+  "immune_state_classifier_present": false,
+  "malignancy_truth_head_present": false,
+  "limitations": [
+    "36 output labels mix cell identities, CAF states, and tumor-associated source labels; only 26 have development-validation support.",
+    "Internal metrics use repeatedly reused development validation, with 9 patient grouping units and 6 studies; they are not unbiased external performance estimates.",
+    "Existing labels are not an independently adjudicated malignancy, genotype, or pathology truth standard.",
+    "Softmax scores are uncalibrated; an optional score threshold is a review heuristic, not validated unknown-type detection.",
+    "No spatial branch, immune-state prediction, clinical diagnosis, treatment recommendation, or proven Xenium transfer is provided.",
+    "Gene aliases, source measurement universes, and upstream pretraining overlap remain incompletely audited."
+  ],
+  "intended_use": "Research annotation assistance with marker review and independent evaluation; not clinical decision making.",
+  "publication_readiness": "Software research preview. A paper needs independent locked evaluation and complete methods; no published software paper or DOI is asserted.",
+  "preprocessing": {
+    "training_expression_scale": "log1p_normalized_1e4",
+    "n_bins": 51,
+    "sequence_length": 1200,
+    "seed": 2026,
+    "canonical_gene_count": 28408,
+    "canonical_gene_order_source_sha256": "90976ce25bbfe9372a1359899bb2ff334d9c6b05fcd9e53654598fafecee743c",
+    "procedure": "Canonical training gene order; positive-gene quantile binning before deterministic barcode-seeded sampling; CLS/pad value -2."
+  },
+  "provenance": {
+    "source_checkpoint_sha256": "55454d80b44331406dbdd5da492a3cdc2bf6a6040d2501ca208ed0ce3b86e842",
+    "exported_checkpoint_sha256": "fa5f52a1c6dc3a4947682155b68526ec779bfadb423c0d81b0f04445aef3b18a",
+    "selection_sha256": "173cc8b872146c7c356cc70e1e58380f07fd013a02e1a590f3938af0f5598a99",
+    "alpha": 0.5,
+    "upstream_repository": "https://github.com/bowang-lab/scGPT",
+    "upstream_code_commit": "cebd6fae655b9c585a4807daa3ac31bb764f06b4",
+    "upstream_weights_source": "https://drive.google.com/drive/folders/1oWh_-ZRdhtoGQ2Fw24HP41FgLoomVo-y?usp=sharing",
+    "upstream_weights_sha256": "6cb5d451ab5c4b33eb673adbe4fddc61d2389df1b89b7651a9fe2e557572b922",
+    "upstream_pretraining_overlap": "not_fully_audited"
+  },
+  "licensing": {
+    "upstream_code_license": "MIT",
+    "upstream_code_license_file": "LICENSE.scGPT.txt",
+    "upstream_weights_redistribution_status": "Not established by the recorded asset manifest; confirm before public redistribution.",
+    "project_weights_license": "Not assigned in this local research preview; no public distribution terms are claimed."
+  }
+}
