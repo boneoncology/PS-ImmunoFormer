@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "purpose": "implementation_equivalence_not_new_accuracy_evidence",
+  "n_existing_training_cells": 8,
+  "cached_tokens_identical": true,
+  "cached_values_identical": true,
+  "devices_verified": [
+    "cpu"
+  ],
+  "model_id": "p34m-20261105",
+  "n_output_logits": 36,
+  "source_checkpoint_sha256": "568902e5cb2276d167626982a6ba099d8469829f2af6a903d649035375d7629f",
+  "class_order_exact": true,
+  "standalone_logit_max_difference": {
+    "cpu": 0.0
+  },
+  "standalone_probability_max_difference": {
+    "cpu": 0.0
+  },
+  "cli_results": [
+    {
+      "name": "cli_original",
+      "max_probability_difference": 1.4901161193847656e-07
+    },
+    {
+      "name": "cli_permuted",
+      "max_probability_difference": 2.0954757928848267e-09
+    }
+  ],
+  "gene_reordering_and_chunk_size_invariance": true,
+  "input_unchanged": true,
+  "no_protected_test_labels_used": true,
+  "software_version": "0.1.0a2",
+  "model_manifest_sha256": "90d525188ac84970dca517e918045db13db76be1f7dab6b0e264debb85d21c70",
+  "exported_state_sha256": "f22d37c41cd7f970b48cff37a558ad3817d819f0b1aa76f3a8fcb0d7237fec34",
+  "tensor_roundtrip_exact": true,
+  "n_state_tensors": 174,
+  "unit_tests_passed": 10,
+  "unit_tests_failed": 0,
+  "install_environment": "Fresh venv with existing scientific system-site packages; not a fully empty dependency environment",
+  "inherited_dependency_conflict": "scikit-survival 0.23.1 requires scikit-learn<1.6,>=1.4.0; inherited scikit-learn is 1.6.1. Unrelated to ps-immunoformer dependencies; not modified.",
+  "m_specific_cuda_equivalence_tested": false,
+  "public_upload_performed": false
+}

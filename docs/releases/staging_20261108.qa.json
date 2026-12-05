@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "date": "2026-11-08",
+  "purpose": "local_source_staging_and_implementation_checks_not_new_accuracy_evidence",
+  "software_version": "0.1.0a2",
+  "environment": {
+    "python": "3.9.23",
+    "numpy": "1.24.4",
+    "torch": "2.3.0+cu121"
+  },
+  "unit_tests": {
+    "command": "PYTHONPATH=src python -m unittest discover -s tests -v",
+    "passed": 10,
+    "failed": 0,
+    "execution_environment": "existing scientific Python environment; no dependency installation or modification",
+    "elapsed_seconds": 0.111
+  },
+  "cli": {
+    "version": "0.1.0a2",
+    "help_passed": true,
+    "model_inspections": [
+      {
+        "model_id": "p34m-20261105",
+        "exit_code": 0,
+        "n_classes": 36,
+        "manifest_validated": true
+      },
+      {
+        "model_id": "p34j-20261025",
+        "exit_code": 0,
+        "n_classes": 36,
+        "manifest_validated": true
+      }
+    ]
+  },
+  "inference_tests_exporters_byte_identical_to_original": true,
+  "original_model_files_unchanged": true,
+  "weights_in_source_tree": false,
+  "old_paper_subtree_excluded": true,
+  "private_absolute_path_scan_matches": [],
+  "raw_or_binary_data_matches": [],
+  "git_remote_created": false,
+  "git_push_performed": false,
+  "public_upload_performed": false,
+  "new_real_cell_inference_performed": false,
+  "new_cuda_equivalence_performed": false,
+  "clean_dependency_install_verified": false,
+  "remote_ci_executed": false,
+  "project_code_license_assigned": false,
+  "model_distribution_terms_confirmed": false,
+  "limits": [
+    "Synthetic tests and local checksum/CLI checks do not establish external accuracy.",
+    "Existing portable model QA is separate and retains its original date/scope.",
+    "Project licensing and distribution metadata remain unresolved.",
+    "No new software wheel or sdist was built in this staging."
+  ],
+  "relative_markdown_links_verified": true
+}
