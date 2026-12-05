@@ -16,16 +16,8 @@
       "source_checkpoint_sha256": "568902e5cb2276d167626982a6ba099d8469829f2af6a903d649035375d7629f",
       "portable_model_sha256": "f22d37c41cd7f970b48cff37a558ad3817d819f0b1aa76f3a8fcb0d7237fec34",
       "model_manifest_sha256": "90d525188ac84970dca517e918045db13db76be1f7dab6b0e264debb85d21c70"
-    },
-    {
-      "display_name": "PS-ImmunoFormer-Base",
-      "short_name": "PSIF-Base",
-      "model_id": "p34j-20261025",
-      "legacy_run_label": "P34J / J",
-      "role": "developmental starting model and comparator",
-      "source_checkpoint_sha256": "55454d80b44331406dbdd5da492a3cdc2bf6a6040d2501ca208ed0ce3b86e842",
-      "portable_model_sha256": "fa5f52a1c6dc3a4947682155b68526ec779bfadb423c0d81b0f04445aef3b18a",
-      "model_manifest_sha256": "d28b83f984b73f2a58e94a15426a4c7cf12853f17e83915f3050beabed0e1c4b"
     }
-  ]
+  ],
+  "distribution_date": "2026-12-05",
+  "distribution_policy": "Only PS-ImmunoFormer (p34m-20261105) is distributed. Earlier model metadata is retained solely as historical provenance."
 }

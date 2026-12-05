@@ -2,6 +2,8 @@
 
 ## Submission repository — 2026-12-05
 
+- Restricted current model distribution to PS-ImmunoFormer (`p34m-20261105`); retained earlier metadata solely as historical provenance.
+
 - Shortened the introduction and usage instructions for the unpublished manuscript.
 - Removed obsolete manuscript and companion-archive descriptions.
 - Preserved runtime, model identities, historical evidence and upstream notices.

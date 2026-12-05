@@ -2,7 +2,7 @@
 
 PS-ImmunoFormer is research software for assisted annotation of human pan-sarcoma single-cell RNA sequencing data. It reads an `.h5ad` expression file and writes candidate cell labels, prediction scores, review flags and run records. The manuscript is unpublished; this repository accompanies the submission.
 
-[中文说明](README.zh-CN.md) · [Model cards](docs/MODEL_CARD.md) · [Model identities](MODEL_MAP.json) · [Scope](docs/RESEARCH_SCOPE.md)
+[中文说明](README.zh-CN.md) · [Model card](docs/MODEL_CARD.md) · [Model identities](MODEL_MAP.json) · [Scope](docs/RESEARCH_SCOPE.md)
 
 ## Installation
 
@@ -14,10 +14,7 @@ python -m pip install .
 
 ## Model and usage
 
-Model bundles are distributed separately from source code. See the repository's [Releases](https://github.com/boneoncology/PS-ImmunoFormer/releases/tag/v0.1.0a2) for available assets. Extract the complete bundle before use; the software does not download weights automatically.
-
-- **PS-ImmunoFormer** (`p34m-20261105`): selected fine-tuned annotation model.
-- **PS-ImmunoFormer-Base** (`p34j-20261025`): developmental starting model and comparator.
+The single distributed model is **PS-ImmunoFormer** (`p34m-20261105`), the selected fine-tuned annotation model. Download its bundle from [Releases](https://github.com/boneoncology/PS-ImmunoFormer/releases/tag/v0.1.0a2); weights are separate from source code. Extract the complete bundle before use; the software does not download weights automatically.
 
 For raw counts stored in `layers["counts"]`:
 
