@@ -1,0 +1,10 @@
+include README.md README.zh-CN.md THIRD_PARTY_NOTICES.md CHANGELOG.md CONTRIBUTING.md CITATION.md MODEL_MAP.json
+recursive-include src/ps_immunoformer *.txt
+recursive-include tests *.py
+recursive-include examples *.py *.ipynb
+recursive-include tools *.py
+recursive-include docs *.md *.json
+prune models
+prune data
+prune outputs
+global-exclude __pycache__ *.py[cod]
