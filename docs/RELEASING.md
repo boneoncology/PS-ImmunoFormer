@@ -4,7 +4,7 @@ The source repository contains inference code, synthetic tests, examples, model 
 
 Before a release, verify code ownership, code licensing and the separate redistribution terms for pretrained and project-created weights; see [LICENSING.md](LICENSING.md). Do not infer a license grant from repository access or from the scGPT code notice.
 
-Use the immutable identifiers in [MODEL_MAP.json](../MODEL_MAP.json). Preserve each bundle's seven files and manifest hashes. Do not rename or edit checksummed internal files when changing an archive's display name. Record archive checksums alongside assets. Rebuild Python distributions from the exact released source.
+Distribute only PS-ImmunoFormer (`p34m-20261105`); historical Base metadata is retained for provenance, without a Base download. Use the immutable identifiers in [MODEL_MAP.json](../MODEL_MAP.json). Preserve each bundle's seven files and manifest hashes. Do not rename or edit checksummed internal files when changing an archive's display name. Record archive checksums alongside assets. Rebuild Python distributions from the exact released source.
 
 From the repository root in a compatible environment:
 

@@ -1,19 +1,19 @@
-# Model cards: PS-ImmunoFormer and PS-ImmunoFormer-Base
+# Model card: PS-ImmunoFormer
 
-This document supplies the current display names; immutable original model-card JSON files are retained under `models/` as provenance. The [model map](../MODEL_MAP.json) records exact source, portable-state and manifest hashes.
+The single distributed model is **PS-ImmunoFormer** (`p34m-20261105`). The [model map](../MODEL_MAP.json) records its exact source, portable-state and manifest hashes. Immutable original model-card JSON files under `models/` are retained as historical provenance, including metadata for the developmental starting model; they do not indicate additional downloadable models.
 
-| Property | PS-ImmunoFormer | PS-ImmunoFormer-Base |
-| --- | --- | --- |
-| Figure label | PSIF | PSIF-Base |
-| Immutable bundle | `p34m-20261105` | `p34j-20261025` |
-| Historical run label | P34M / M | P34J / J |
-| Development role | Selected exposure-balanced fine-tuned model | Starting model and comparator |
-| Construction | Selected `pilot / exposure_ce / epoch 1`, initialized from Base | 0.5 parameter interpolation between compatible P34I-B and P34I-C epoch-1 checkpoints |
-| Internal accuracy / micro-F1 | 0.7244089799 | 0.7170011314 |
-| Macro-F1 over 26 supported classes | 0.5305834113 | 0.5272039490 |
-| Source-local group macro-F1 | 0.5908095638 | 0.5863488461 |
+| Property | PS-ImmunoFormer |
+| --- | --- |
+| Figure label | PSIF |
+| Immutable bundle | `p34m-20261105` |
+| Historical run label | P34M / M |
+| Development role | Selected exposure-balanced fine-tuned model |
+| Construction | Selected `pilot / exposure_ce / epoch 1`, initialized from the developmental starting model |
+| Internal accuracy / micro-F1 | 0.7244089799 |
+| Macro-F1 over 26 supported classes | 0.5305834113 |
+| Source-local group macro-F1 | 0.5908095638 |
 
-Both are single checkpoints at inference. Base is a project-development checkpoint, not an unmodified pretrained foundation model. The shared encoder is derived from scGPT: 12 Transformer layers, 8 heads, width 512, normalized CLS and a linear 36-output classifier. Legacy architecture identifier `p34j_scgpt` and Python class `P34JClassifier` are compatibility identifiers; the supplied bundle determines which weights run.
+PS-ImmunoFormer uses a single checkpoint at inference. Its developmental starting model, historically named PS-ImmunoFormer-Base (`p34j-20261025`), was a project-development checkpoint, not an unmodified pretrained foundation model. Base is no longer distributed. The encoder derives from scGPT: 12 Transformer layers, 8 heads, width 512, normalized CLS and a linear 36-output classifier. Legacy architecture identifier `p34j_scgpt` and Python class `P34JClassifier` are compatibility identifiers; the supplied bundle determines which weights run.
 
 ## Input contract
 
@@ -35,4 +35,4 @@ The original portable release checked exact tensor export, class order, genes, c
 
 The immutable bundle cards and manifests retain original display strings because changing those files would invalidate their recorded hashes. Current display names are attached externally in `MODEL_MAP.json`. No weights have been changed or re-exported for naming.
 
-The upstream code commit is `cebd6fae655b9c585a4807daa3ac31bb764f06b4`; its MIT notice is retained. Project licensing and separate pretrained-weight redistribution terms remain unassigned; see [licensing status](LICENSING.md). The bundles contain weights and metadata, not training-cell matrices.
+The upstream code commit is `cebd6fae655b9c585a4807daa3ac31bb764f06b4`; its MIT notice is retained. Project licensing and separate pretrained-weight redistribution terms remain unassigned; see [licensing status](LICENSING.md). The distributed bundle contains weights and metadata, not training-cell matrices.
